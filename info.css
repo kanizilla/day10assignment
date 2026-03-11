@@ -1,0 +1,67 @@
+p{
+  text-align:justify;
+  text-shadow: 5px 5px 5px crimson;
+  font-size: 20px;
+  color: violet;
+  margin-left: 30px;
+  max-width: 600px;
+
+}
+body{
+  font-family: Bitcount Grid Double Ink, sans-serif,Arial, Helvetica, sans-serif;
+  background-color: black;
+  background: linear-gradient(to right, rgb(0, 0, 0), rgb(215, 81, 146));
+}
+button{
+  color: black;
+  border:2px solid hsl(300, 4%, 91%);
+  padding: 10px 20px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 50px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+button:hover{
+  background-color: crimson;
+  color: white;
+}
+div{
+  border: 2px solid hsl(300, 4%, 91%);
+  padding: 20px;
+  margin: 20px;
+  background-color: hsl(300, 4%, 91%);
+  border-radius: 200px;
+  
+} 
+video{
+  float: right;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  height: 90%;
+}
+#b1{
+  background-color: blue;
+}
+#b2{
+  
+  background-color: rgb(2, 2, 2);
+  color: white;
+}
+
+#b3{
+  background-color: red;
+}
+#b3:hover{
+  background-color: white;
+  color: black;
+}
+#b4{
+  background-color: yellow;
+}
+#b5{
+  background-color: green;
+}
